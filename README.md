@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/soukyu-console-mobile.svg">
-  <img src="assets/soukyu-console.svg" width="100%" alt="Soukyu — AI Engineer. User-owned public-repository inventory rechecked 2026-12-08 07:09 ICT: 55 total (16 non-fork repositories including this profile, plus 39 forks). GraphQL activity snapshot rechecked 2026-12-08 07:09 ICT, UTC window 2025-12-07T00:00:00Z–2026-12-06T23:59:59Z: 472 contributions (41 from restricted repositories) across the previous 365 complete UTC days, including 134 commits, 189 pull-request contributions, 52 reviews and 2 issues.">
+  <img src="assets/soukyu-console.svg" width="100%" alt="Soukyu — AI Engineer. User-owned public-repository inventory rechecked 2026-12-08 17:10 ICT: 55 total (16 non-fork repositories including this profile, plus 39 forks). GraphQL activity snapshot rechecked 2026-12-08 17:10 ICT, UTC window 2025-12-07T00:00:00Z–2026-12-06T23:59:59Z: 475 contributions (41 from restricted repositories) across the previous 365 complete UTC days, including 136 commits, 190 pull-request contributions, 52 reviews and 2 issues.">
 </picture>
 
-<p align="center"><sub>User-owned public-repository inventory (live check 2026-12-08 07:09 ICT): 16 non-fork repositories (including this profile) + 39 forks = 55 total.</sub></p>
+<p align="center"><sub>User-owned public-repository inventory (live check 2026-12-08 17:10 ICT): 16 non-fork repositories (including this profile) + 39 forks = 55 total.</sub></p>
 
-**GitHub contribution snapshot (GraphQL, rechecked 2026-12-08 07:09 ICT / UTC window 2025-12-07T00:00:00Z–2026-12-06T23:59:59Z):** 55 owned public repositories total: 16 non-fork public repositories including this profile, plus 39 forks; 472 contributions across the previous 365 complete UTC days, including 134 commits, 189 pull-request contributions, 52 reviews and 2 issues. 41 contributions are from restricted repositories.
+**GitHub contribution snapshot (GraphQL, rechecked 2026-12-08 17:10 ICT / UTC window 2025-12-07T00:00:00Z–2026-12-06T23:59:59Z):** 55 owned public repositories total: 16 non-fork public repositories including this profile, plus 39 forks; 475 contributions across the previous 365 complete UTC days, including 136 commits, 190 pull-request contributions, 52 reviews and 2 issues. 41 contributions are from restricted repositories.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/soukyu-activity-mobile.svg">
